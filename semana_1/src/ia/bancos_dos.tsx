@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { bancos } from "./clases/banco.js";
+import { bancos } from "../clases/banco.js";
 
 // Tipo para banco
 type Banco = {

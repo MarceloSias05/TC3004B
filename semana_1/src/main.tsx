@@ -6,18 +6,21 @@ import './clases/array.ts'
 import './clases/objetos.ts'
 import './clases/funciones.ts'
 import './clases/import.ts'
-import './clases/bancos.tsx'
 import Variables from './variables.tsx'
-import Hello from './hello.tsx'
-import BancosDos from './bancos_dos.tsx'
-
-import { bancos } from './clases/banco.js';
-import Bancos from './clases/bancos.tsx'
-import 
+import Hello from './ia/hello.tsx'
+import BancosDos from './ia/bancos_dos.tsx'
+import Bancos from './ia/bancos_ia.tsx'
+import { Bancos as Ab} from './sin_ia/bancos.tsx'
+import Funciones from './sin_ia/funciones.tsx'
+import Hola from './sin_ia/hola.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
       <Bancos />
+          {/* ejercicio sin IA*/}
+    <Ab />
+    <Funciones />
+    <Hola />
 
     {/* ejercicio con IA*/}
     <Hello />
