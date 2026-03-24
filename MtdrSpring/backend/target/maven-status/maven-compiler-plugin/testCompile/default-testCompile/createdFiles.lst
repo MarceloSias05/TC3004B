@@ -1,0 +1,5 @@
+com/springboot/MyToDoList/domain/usecases/CompleteTodoUseCaseTest.class
+com/springboot/MyToDoList/domain/usecases/AddTodoUseCaseTest.class
+com/springboot/MyToDoList/domain/usecases/EditTodoUseCaseTest.class
+com/springboot/MyToDoList/domain/usecases/GetTodosUseCaseTest.class
+com/springboot/MyToDoList/domain/usecases/DeleteTodoUseCaseTest.class

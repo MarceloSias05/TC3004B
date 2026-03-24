@@ -1,0 +1,5 @@
+/Users/arnoldomarcelo/Documents/6to/TC3004B/MtdrSpring/backend/src/test/java/com/springboot/MyToDoList/domain/usecases/AddTodoUseCaseTest.java
+/Users/arnoldomarcelo/Documents/6to/TC3004B/MtdrSpring/backend/src/test/java/com/springboot/MyToDoList/domain/usecases/CompleteTodoUseCaseTest.java
+/Users/arnoldomarcelo/Documents/6to/TC3004B/MtdrSpring/backend/src/test/java/com/springboot/MyToDoList/domain/usecases/DeleteTodoUseCaseTest.java
+/Users/arnoldomarcelo/Documents/6to/TC3004B/MtdrSpring/backend/src/test/java/com/springboot/MyToDoList/domain/usecases/EditTodoUseCaseTest.java
+/Users/arnoldomarcelo/Documents/6to/TC3004B/MtdrSpring/backend/src/test/java/com/springboot/MyToDoList/domain/usecases/GetTodosUseCaseTest.java
